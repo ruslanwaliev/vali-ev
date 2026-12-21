@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#191918">
+<title>VALIEV · Ruslan Valiev</title>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="alternate" hreflang="ru" href="https://vali-ev.com/ru/">
+<link rel="alternate" hreflang="en" href="https://vali-ev.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://vali-ev.com/">
+<script>
+let preferred;
+try { preferred = localStorage.getItem("valiev.siteLanguage"); } catch {}
+if (preferred !== "ru" && preferred !== "en") {
+  preferred = /^ru(?:-|$)/i.test(navigator.language) ? "ru" : "en";
+}
+const next = location.protocol === "file:" ? "index.html" : "";
+location.replace(preferred + "/" + next);
+</script>
+</head>
+<body>
+<main class="frame entry">
+  <h1>VALIEV</h1>
+  <nav class="language" aria-label="Language">
+    <a lang="en" href="en/index.html">English</a>
+    <a lang="ru" href="ru/index.html">Русский</a>
+  </nav>
+</main>
+</body>
+</html>
