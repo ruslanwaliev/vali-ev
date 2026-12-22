@@ -23,7 +23,7 @@ footer{min-height:76px;color:var(--muted);font-size:14px;border-top:1px solid va
 .identity,.node{position:relative;border:1px solid var(--line);border-radius:3px}
 .identity{padding:clamp(24px,2.7vw,41px);background:var(--plate);border-color:var(--ink)}
 h1{font-size:36px;line-height:1.13;font-weight:600;letter-spacing:-.02em}
-h1 strong{display:block;font-size:18px;line-height:1.4;font-weight:400;margin-top:6px;letter-spacing:0}
+.identity .credit{display:block;font-size:12px;line-height:1.5;color:var(--muted);margin-top:20px}
 .identity p,.career p{font-size:14px;line-height:1.58;color:var(--muted);margin-top:24px;max-width:37ch}
 .stub{position:absolute;right:100%;width:4.25vw;top:50%;transform:translateY(-50%);display:grid;gap:11px}
 .stub i{position:relative;height:1px;background:var(--line);opacity:.64}
@@ -82,3 +82,7 @@ header{height:68px}.brand{font-size:20px}.controls{gap:14px}
 footer{min-height:62px;font-size:13px}
 }
 @media(max-width:360px){.node{gap:7px;padding:0 9px}.node>.i{width:16px}.circuit main{--indent:20px}}
+
+.identity h1{font-size:clamp(27px,2.97vw,36px);text-wrap:balance}
+.identity p{margin-top:16px;text-wrap:pretty}
+@media(max-width:900px){.identity h1{font-size:clamp(25px,7.4vw,36px)}}
